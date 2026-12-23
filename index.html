@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog UMKM Desa Asempapak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=27">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Buka menu" aria-controls="menu-utama" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+<a class="brand" href="#beranda" id="judul">UMKM Desa</a>
+<button class="nav-scrim" id="nav-scrim" type="button" aria-label="Tutup menu" hidden></button>
+<nav id="menu-utama" aria-label="Menu utama">
+<button class="nav-close" id="nav-close" type="button" aria-label="Tutup menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+<a href="#beranda" data-tab="beranda">Beranda</a>
+<a href="#umkm" data-tab="umkm">Daftar UMKM</a>
+<a href="#tentang" data-tab="tentang">Tentang</a>
+</nav></div></header>
+
+<section id="beranda" class="tab"><div class="wrap hero">
+<h1>Produk lokal <span class="nama-desa">desa kami</span></h1>
+<p>Kumpulan usaha warga dalam satu tempat. Kenali usahanya, lihat produknya, lalu pesan langsung lewat WhatsApp.</p>
+<a class="lanjut" href="#umkm">Lihat daftar UMKM</a>
+</div></section>
+
+<section id="umkm" class="tab" hidden>
+<div class="tools" id="alat-pencarian"><div class="wrap">
+<input id="cari" type="search" placeholder="Cari usaha atau produk" aria-label="Cari usaha atau produk">
+<div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+</div></div>
+<main><div class="wrap">
+<div id="daftar" class="grid" aria-live="polite"></div>
+<div id="detail-umkm" class="detail-umkm" hidden></div>
+<div id="info" class="info">Memuat data…</div>
+</div></main>
+</section>
+
+<section id="tentang" class="tab" hidden><div class="wrap tentang-wrap">
+<header class="tentang-hero">
+<p class="tentang-eyebrow"><i class="fa-solid fa-store" aria-hidden="true"></i> Katalog UMKM <span class="nama-desa">desa kami</span></p>
+<h1>Tentang situs ini</h1>
+<p>Mengenal usaha lokal, menemukan produk, dan terhubung langsung dengan penjual.</p>
+</header>
+<div class="tentang-grid">
+<article class="tentang-card">
+<div class="tentang-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+<h2>Latar belakang</h2>
+<p>Banyak usaha warga <span class="nama-desa">desa kami</span> belum punya media promosi online. Situs ini mengumpulkan semua UMKM desa dalam satu katalog agar mudah ditemukan.</p>
+</article>
+<article class="tentang-card">
+<div class="tentang-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+<h2>Tujuan</h2>
+<ul class="tentang-list">
+<li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Memperkenalkan usaha dan produk lokal kepada lebih banyak orang.</span></li>
+<li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Memudahkan pembeli memesan langsung ke penjual.</span></li>
+<li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Memberi pihak desa cara mudah memperbarui data lewat Google Sheets.</span></li>
+</ul>
+</article>
+<article class="tentang-card tentang-pesan">
+<div class="tentang-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div>
+<h2>Cara memesan</h2>
+<ol class="langkah-list">
+<li><span class="nomor-langkah">1</span><span>Buka Daftar UMKM, lalu cari usaha atau produk yang diinginkan.</span></li>
+<li><span class="nomor-langkah">2</span><span>Klik tombol WhatsApp pada kartu usaha. Chat ke penjual terbuka dengan pesan yang sudah terisi.</span></li>
+<li><span class="nomor-langkah">3</span><span>Sepakati jumlah, pembayaran, dan pengambilan atau pengiriman langsung dengan penjual.</span></li>
+</ol>
+<p class="catatan-katalog"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Situs ini hanya katalog dan tidak memproses pembayaran.</p>
+</article>
+<article class="tentang-card">
+<div class="tentang-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+<h2>Untuk pelaku UMKM</h2>
+<p>Ingin usaha ditambahkan atau data produk diubah? Hubungi pihak desa atau tim KKN di <strong>[isi nomor atau kontak admin]</strong>.</p>
+</article>
+<article class="tentang-card">
+<div class="tentang-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+<h2>Pengelola</h2>
+<p>Dibuat oleh Tim KKN Universitas 17 Agustus 1945 bersama pemerintah <span class="nama-desa">desa kami</span>.</p>
+</article>
+</div>
+</div></section>
+<footer id="foot"></footer>
+
+<script src="foto/script.js?v=14"></script>
+</body>
+</html>
