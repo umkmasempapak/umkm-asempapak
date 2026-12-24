@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umkmasempapak.github.io/umkm-asempapak/sitemap.xml
